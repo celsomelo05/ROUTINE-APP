@@ -1,0 +1,21 @@
+{
+  "name": "RoutineApp",
+  "short_name": "Routine",
+  "description": "Organize sua rotina, hábitos, finanças e metas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080f",
+  "theme_color": "#5b4cf5",
+  "orientation": "portrait-primary",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["productivity", "lifestyle", "finance"],
+  "shortcuts": [
+    { "name": "Nova Tarefa", "url": "/?view=tasks&new=1",  "description": "Criar nova tarefa" },
+    { "name": "Modo Foco",   "url": "/?view=focus",        "description": "Iniciar sessão Pomodoro" },
+    { "name": "Finanças",    "url": "/?view=finance",      "description": "Ver finanças" }
+  ]
+}
